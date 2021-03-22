@@ -25,6 +25,7 @@ We also looked at some [Mackenzie Child](https://www.youtube.com/watch?v=fP64Wvz
 
 ## To address tomorrow:
 
+* catch up - how is everyone feeling about rails architecture now?
 * app deployment - set the posts index as the root of our app before we deploy?
 * we will need database seeds for development and testing - set these up?
 * first user stories - break these down into small tasks
