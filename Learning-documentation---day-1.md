@@ -30,7 +30,7 @@ We also looked at some [Mackenzie Child](https://www.youtube.com/watch?v=fP64Wvz
 * we will need database seeds for development and testing - set these up?
 * first user stories - break these down into small tasks
 * web tools - are there any dev tools we want to use? wireframing? diagramming? accessibility?
-* rails console looks like it will be useful but seems to require an extra gem. install this?
+* rails console looks like it will be useful but I needed to update gems - can we all use it?
 
 areas to read up on further:
 
