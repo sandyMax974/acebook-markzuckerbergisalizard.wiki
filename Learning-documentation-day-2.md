@@ -19,7 +19,7 @@ We also had a look at decomposing the "User can Sign Up" User story into smaller
 after group reflection we decided the priority should be:
 * Test coverage, quality checks, code style (KW & SP)
 * Ordering posts by newest (CC & MC)
-* Starting on the User class/table (JH & NB)
+* Starting on the User sign up (JH & NB)
 
 in terms of documentation, we looked at:
 * [Rails Tutorial - Modeling Users](https://rails-3-2.railstutorial.org/book/modeling_users)
