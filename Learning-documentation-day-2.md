@@ -1,4 +1,7 @@
 # Day 2
 
+After taking the first afternoon of day 1 away to do some reading and research, we grouped back up on day 2 to consolidate our findings and attempt to fill in any knowledge gap between us before carrying on.
+Most of the research was spent around understanding the Rails set up directories and the influence and set up of Heroku.
+
 The first task of the day was to start assigning roles, and to evaluate priority on user stories.
 We went ahead and assigned Scrum Master and Scribe/Reporter roles to two team member (Christine Chee & Nicolas Bermejo respectively).
