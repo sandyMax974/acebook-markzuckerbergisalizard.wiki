@@ -31,7 +31,7 @@ in terms of documentation, we looked at:
 * Rails uses a slightly different syntax to ruby, there would be quite a lot of refactoring to go through to clean the code.
 
 ## Concrete learning
-* Rails uses a lot of inbuilt method and frameworks, which facilitates coding and creation of different tables, classes etc.
+* Rails uses a lot of inbuilt method and frameworks, which facilitates coding and creation of different tables, classes etc. but also needs getting used to a new syntax.
 
 ## To address tomorrow
 * Sign up / Sign in / Sign Out
