@@ -8,7 +8,11 @@ We went ahead and assigned Scrum Master and Scribe/Reporter roles to two team me
 
 ### tasks for the day
 
+The first step the group took was to set up the homepage and deploy it on Heroku.
+
 after group reflection we decided the priority should be:
 * Test coverage, quality checks, code style
 * Ordering posts by newest
 * Starting on the User class/table
+
+
