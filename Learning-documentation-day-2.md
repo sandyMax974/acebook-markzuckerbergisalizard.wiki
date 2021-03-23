@@ -24,7 +24,7 @@ in terms of documentation, we looked at:
 
 
 ## Concrete learning
-
+* Rails uses a lot of inbuilt method and frameworks, which facilitates coding and creation of different tables, classes etc.
 
 ## To address tomorrow
 
