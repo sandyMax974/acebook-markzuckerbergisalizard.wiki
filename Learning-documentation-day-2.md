@@ -16,7 +16,7 @@ after group reflection we decided the priority should be:
 * Starting on the User class/table
 
 in terms of documentation, we looked at:
-* [Rails Tutorial](https://rails-3-2.railstutorial.org/book)
+* [Rails Tutorial - Modeling Users](https://rails-3-2.railstutorial.org/book/modeling_users)
 * 
 * 
 
