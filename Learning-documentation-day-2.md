@@ -6,7 +6,7 @@ Most of the research was spent around understanding the Rails set up directories
 The first task of the day was to start assigning roles, and to evaluate priority on user stories.
 We went ahead and assigned Scrum Master and Scribe/Reporter roles to two team member (CC & NB respectively).
 
-## tasks for the day
+## Tasks for the day
 
 The first step the group took was to set up the homepage and deploy it on Heroku.
 We also had a look at decomposing the "User can Sign Up" User story into smaller ones:
