@@ -23,4 +23,9 @@ in terms of documentation, we looked at:
 ## Obstacles
 
 
-##
+## Concrete learning
+
+
+## To address tomorrow
+
+
