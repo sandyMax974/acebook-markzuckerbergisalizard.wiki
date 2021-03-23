@@ -41,3 +41,4 @@ In terms of documentation, we looked at:
 * Sign up / Sign in / Sign Out
 * Finishing the test coverage (some bits missing
 * CI/CD
+* Sprint Review
