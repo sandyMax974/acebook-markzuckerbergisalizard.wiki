@@ -9,6 +9,12 @@ We went ahead and assigned Scrum Master and Scribe/Reporter roles to two team me
 ## tasks for the day
 
 The first step the group took was to set up the homepage and deploy it on Heroku.
+We also had a look at decomposing the "User can Sign Up" User story into smaller ones:
+* create user model
+* account authentication
+* password encryption
+* edge cases
+
 
 after group reflection we decided the priority should be:
 * Test coverage, quality checks, code style (KW & SP)
