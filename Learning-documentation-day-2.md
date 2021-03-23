@@ -15,4 +15,9 @@ after group reflection we decided the priority should be:
 * Ordering posts by newest
 * Starting on the User class/table
 
+in terms of documentation, we looked at:
+* [Rails Tutorial](https://rails-3-2.railstutorial.org/)
+* 
+* 
+
 
