@@ -5,3 +5,10 @@ Most of the research was spent around understanding the Rails set up directories
 
 The first task of the day was to start assigning roles, and to evaluate priority on user stories.
 We went ahead and assigned Scrum Master and Scribe/Reporter roles to two team member (Christine Chee & Nicolas Bermejo respectively).
+
+### tasks for the day
+
+after group reflection we decided the priority should be:
+* Test coverage, quality checks, code style
+* Ordering posts by newest
+* Starting on the User class/table
