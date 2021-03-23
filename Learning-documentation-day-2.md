@@ -27,5 +27,4 @@ in terms of documentation, we looked at:
 * Rails uses a lot of inbuilt method and frameworks, which facilitates coding and creation of different tables, classes etc.
 
 ## To address tomorrow
-
-
+* Sign up / Sign in / Sign Out
