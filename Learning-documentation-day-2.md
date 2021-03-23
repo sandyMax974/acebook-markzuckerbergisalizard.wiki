@@ -21,6 +21,7 @@ in terms of documentation, we looked at:
 * 
 
 ## Obstacles
+* It seems the branch needs to be "main" rather than "master" in Heroku. We had to change this to be able to deploy Rails into Heroku.
 * Rails uses a slightly different syntax to ruby, there would be quite a lot of refactoring to go through to clean the code.
 
 ## Concrete learning
