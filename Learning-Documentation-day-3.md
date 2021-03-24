@@ -7,10 +7,9 @@ Today the roles have been rotated again and assigned Scrum Master and Scribe/Rep
 ## Tasks for the day
 
 
-* task 1
-* task 2
-* task 3
-* task 4
+* Test Coverage and quality check continued
+* CI & CD implementation
+* Finishing user sign up & sign in inc frontend
 
 
 After group reflection we decided the priority should be:
