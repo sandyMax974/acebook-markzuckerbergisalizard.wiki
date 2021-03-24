@@ -15,7 +15,7 @@ After group reflection we decided the priority should be:
 
 In terms of documentation, we looked at:
 * https://thoughtbot.com/blog/circleci-2-rails
-* 
+* Rails Tutorial - Modeling Users
 * 
 
 ## Obstacles
