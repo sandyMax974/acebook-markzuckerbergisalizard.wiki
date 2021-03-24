@@ -20,7 +20,7 @@ In terms of documentation, we looked at:
 
 ## Obstacles
 * Circle CI auto config failed, so we have to look at manually setting it up
-* 
+* Following doc to a tee caused confusion
 * 
 
 
@@ -30,5 +30,5 @@ In terms of documentation, we looked at:
 * 
 
 ## To address tomorrow
-* Posting accepting User ID
-* 
+* Finishing off user cards
+* Splitting up cards into individual tasks to prepare for the next sprint
