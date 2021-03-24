@@ -1,7 +1,5 @@
 # Day 3
 
-*blank*
-
 Today the roles have been rotated again and assigned Scrum Master and Scribe/Reporter roles to two team member (NB & MC respectively).
 
 ## Tasks for the day
@@ -27,9 +25,10 @@ In terms of documentation, we looked at:
 
 
 ## Concrete learning
-* 
-* 
+* Learn how to setup a CI
+* How to setup controller for user setup and login
 * 
 
 ## To address tomorrow
-
+* Posting accepting User ID
+* 
